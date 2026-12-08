@@ -21,6 +21,28 @@ Com isso você abre uma área de trabalho Linux (Xfce, LXQt, etc.) em uma janela
 
 ---
 
+## Downloads dos apps (espelho neste repositório)
+
+Cópias dos APKs para facilitar (os originais estão nos links oficiais):
+
+| App | Arquivo | Download |
+|---|---|---|
+| Termux:X11 | `termux-x11.apk` (14,7 MB) | [baixar](https://github.com/Promes101/KGF-descktop-installar/releases/download/apps/termux-x11.apk) |
+| ashell | `ashell.apk` (2,2 MB) | [baixar](https://github.com/Promes101/KGF-descktop-installar/releases/download/apps/ashell.apk) |
+
+Página da release: https://github.com/Promes101/KGF-descktop-installar/releases/tag/apps
+
+Conferir integridade (SHA-256):
+
+```
+7aaf50be6a2de883f32278cea89abe1be2f02e693eff9e3411271c7736b30976  termux-x11.apk
+cf52769d27dc4e715dbfced7e2f3fce52cab09da0645bca83ffc8c66860726f4  ashell.apk
+```
+
+> Termux:X11 oficial: https://github.com/termux/termux-x11/releases
+
+---
+
 ## Passo a passo
 
 ### 1) Instale o Termux
